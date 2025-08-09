@@ -1,10 +1,9 @@
 import { createTheme } from "@mui/material/styles";
 import { palette } from "./palette";
 import { elevations } from "./elevations";
-import './mui-overrides';
 
 declare module "@mui/material/Button" {
-    interface ButtonPropsVariantOverrides {
+  interface ButtonPropsVariantOverrides {
     primary: true;
     secondary: true;
     text: true;
@@ -12,12 +11,11 @@ declare module "@mui/material/Button" {
 }
 
 declare module "@mui/material/IconButton" {
-  interface IconButtonPropsVariantOverrides {
-    primary: true;
-    secondary: true;
-    text: true;
+  interface IconButtonOwnProps {
+    variant?: "primary" | "secondary" | "text";
   }
 }
+
 declare module "@mui/material/Chip" {
   interface ChipPropsVariantOverrides {
     pillFilled: true;
@@ -26,6 +24,7 @@ declare module "@mui/material/Chip" {
     roundedOutline: true;
   }
 }
+
 
 const primaryButtonStyle = {
   backgroundColor: palette.primary.main,
@@ -173,13 +172,13 @@ const chipRoundedOutlineStyle = {
   },
 };
 
-const theme = createTheme({
+export const theme = createTheme({
   direction: "rtl",
   components: {
     MuiButton: {
       variants: [
         {
-          props: { variant: "primary" },
+          props: { variant: "primary" } as any,
           style: primaryButtonStyle,
         },
         {
@@ -287,12 +286,6 @@ const theme = createTheme({
             "&.Mui-disabled": {
               color: palette.disabled.text,
             },
-            right: "1.5rem",
-            left: "auto",
-            transformOrigin: "top right",
-            "&.MuiInputLabel-shrink": {
-              transform: "translate(10px, -50%) scale(0.75)",
-            },
           },
         },
       },
@@ -313,6 +306,14 @@ const theme = createTheme({
           },
           "& .MuiInputBase-root.Mui-disabled svg": {
             color: palette.disabled.outline,
+          },
+           "& .MuiInputLabel-root": {
+            right: "1.5rem",
+            left: "auto",
+            transformOrigin: "top right",
+            "&.MuiInputLabel-shrink": {
+              transform: "translate(10px, -50%) scale(0.75)",
+            },
           },
           "&:hover": {
             ".MuiInputLabel-root:not(.Mui-error)": {
@@ -416,6 +417,7 @@ const theme = createTheme({
           "&:hover": {
             backgroundColor: palette.generalHoverPress.hover,
           },
+          direction: "rtl",
         },
         icon: {
           left: "1rem",
@@ -443,6 +445,7 @@ const theme = createTheme({
     MuiSwitch: {
       styleOverrides: {
         root: {
+          direction: "rtl",
           width: 41,
           height: 21,
           padding: 0,
@@ -512,5 +515,3 @@ const theme = createTheme({
     },
   },
 });
-
-export { palette, elevations };

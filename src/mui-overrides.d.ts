@@ -1,4 +1,4 @@
-export declare module "@mui/material/Button" {
+declare module "@mui/material/Button" {
   interface ButtonPropsVariantOverrides {
     primary: true;
     secondary: true;
@@ -6,15 +6,13 @@ export declare module "@mui/material/Button" {
   }
 }
 
-export declare module "@mui/material/IconButton" {
-  interface IconButtonPropsVariantOverrides {
-    primary: true;
-    secondary: true;
-    text: true;
+declare module "@mui/material/IconButton" {
+  interface IconButtonOwnProps {
+    variant?: "primary" | "secondary" | "text";
   }
 }
 
-export declare module "@mui/material/Chip" {
+declare module "@mui/material/Chip" {
   interface ChipPropsVariantOverrides {
     pillFilled: true;
     pillOutline: true;
