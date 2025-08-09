@@ -1,0 +1,81 @@
+export const palette = {
+  primary: {
+    main: '#00085D',
+    hover: '#1A0038',
+    pressed: '#060EAC',
+    focus: '#3F52FF',
+    background: '#F1F5FF',
+    items: '#CEDAFF',
+  },
+  secondary: {
+    main: '#F8BC00',
+    hover: '#D75900',
+    background: '#FFFAF5',
+    focus: '#FFEDD6',
+    pressed: '#FFD6A3',
+  },
+  text: {
+    mainHeaders: '#000000',
+    subHeaders: '#344054',
+    body: '#667085',
+    onButtons: '#FFFFFF',
+    link: '#3F52FF',
+    color: '#00085D',
+    placeholder: '#999999',
+    helperText: '#667085',
+  },
+  error: {
+    dark: '#D32F2F',
+    main: '#F86868',
+    light: '#F4D3D3',
+  },
+  success: {
+    dark: '#2E7D32',
+    main: '#56C45C',
+    light: '#D3F4DD',
+  },
+  warning: {
+    dark: '#A44400',
+    main: '#FFA726',
+    light: '#FFDEB9',
+  },
+  info: {
+    dark: '#0068F5',
+    main: '#99C2FB',
+    light: '#D3E6FF',
+  },
+  icons: {
+    color: '#FFFFFF',
+    color2: '#000000',
+    default: '#667085',
+    color4: '#F8BC00',
+    color5: '#00085D',
+  },
+  background: {
+    main: '#FFFFFF',
+    background2: '#F6F9FC',
+    background3: '#F9FAFB',
+    background4: '#F1F5FF',
+    disabled: '#EFEFEF',
+    componentFill: '#FFFFFF',
+    modals: '#B7B7B7'
+  },
+  outlinesDividers: {
+    outlineMain: '#AEAEAE',
+    outlineLight: '#D4D4D4',
+    outlinePressed: '#00085D',
+    tableDivider: '#F1F1F1',
+    hover: '#667085',
+    outlineHover: '#1A0038',
+    outlineComponents: '#C0C0C0',
+  },
+  disabled: {
+    fill: '#E5E5E5',
+    text: '#999999',
+    outline: '#E1E1E1',
+  },
+  generalHoverPress: {
+    hover: '#F9FAFB',
+    press: '#F3F4F6',
+  },
+}; 

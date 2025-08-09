@@ -1,0 +1,13 @@
+{
+    "exclude": ["node_modules", "build"],
+    "compilerOptions": 
+    {
+        "lib": ["ESNext"],
+        "module": "esnext",
+        "target": "esNext",
+        "moduleDetection": "force",
+        "outDir": "build",
+        "skipLibCheck": false,
+        "strict": false
+    }
+}
